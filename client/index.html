@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance Manager — Student Attendance System</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Attendance Manager</div>
+    <div id="user-box" class="hidden">
+      <span id="user-name"></span>
+      <span id="user-role" class="role-badge"></span>
+      <button id="logout-btn" class="btn small">Logout</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Login -->
+    <section id="login-view" class="card narrow">
+      <h1>Login</h1>
+      <p class="muted">Faculty and students log in with their college email.</p>
+      <form id="login-form">
+        <label>Email
+          <input type="email" id="login-email" placeholder="you@college.edu" required>
+        </label>
+        <label>Password
+          <input type="password" id="login-password" placeholder="Your password" required>
+        </label>
+        <button class="btn primary" type="submit">Login</button>
+      </form>
+      <p id="login-error" class="error hidden"></p>
+      <div class="demo">
+        <p><strong>Demo accounts</strong></p>
+        <p>Faculty — faculty@college.edu / Faculty@123</p>
+        <p>Student — student@college.edu / Student@123</p>
+      </div>
+    </section>
+
+    <!-- Faculty -->
+    <section id="faculty-view" class="hidden">
+      <h1>Faculty Dashboard</h1>
+
+      <div class="card">
+        <h2>Mark Attendance</h2>
+        <div class="row">
+          <label>Subject
+            <select id="mark-subject"></select>
+          </label>
+          <label>Date
+            <input type="date" id="mark-date">
+          </label>
+          <button id="load-roster-btn" class="btn">Load Class</button>
+        </div>
+        <table id="roster-table" class="hidden">
+          <thead>
+            <tr><th>Roll No</th><th>Name</th><th>Status</th></tr>
+          </thead>
+          <tbody id="roster-body"></tbody>
+        </table>
+        <button id="save-attendance-btn" class="btn primary hidden">Save Attendance</button>
+        <p id="mark-msg" class="hidden"></p>
+      </div>
+
+      <div class="card">
+        <h2>Attendance Reports</h2>
+        <div class="row">
+          <button id="refresh-report-btn" class="btn">Refresh</button>
+          <button id="export-btn" class="btn">Download CSV Report</button>
+        </div>
+        <div id="report-wrap"></div>
+      </div>
+    </section>
+
+    <!-- Student -->
+    <section id="student-view" class="hidden">
+      <h1 id="student-title">My Attendance</h1>
+      <div id="student-summary" class="cards"></div>
+      <div class="card">
+        <h2>Recent Classes</h2>
+        <table>
+          <thead>
+            <tr><th>Date</th><th>Subject</th><th>Status</th></tr>
+          </thead>
+          <tbody id="recent-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

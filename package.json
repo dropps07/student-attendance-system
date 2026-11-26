@@ -1,0 +1,1 @@
+{"dependencies":{"bcryptjs":"^2.4.3","express":"^4.21.2","jsonwebtoken":"^9.0.2"},"description":"Full-stack Student Attendance Management System (Express + vanilla JS frontend), built for AWS deployment (EC2, S3, IAM, VPC, EBS).","main":"server/index.js","name":"student-attendance-system","scripts":{"start":"node server/index.js"},"version":"1.0.0"}

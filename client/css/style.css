@@ -1,0 +1,146 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f1f4f8;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+.hidden { display: none !important; }
+.muted { color: #6b7280; margin-bottom: 16px; }
+.error { color: #dc2626; margin-top: 12px; }
+.success { color: #15803d; margin-top: 12px; }
+
+/* Top bar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e3a5f;
+  color: #fff;
+  padding: 14px 28px;
+}
+.brand { font-size: 20px; font-weight: 700; letter-spacing: 0.5px; }
+#user-box { display: flex; align-items: center; gap: 12px; }
+.role-badge {
+  background: #c9a227;
+  color: #1e3a5f;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+main { max-width: 960px; margin: 0 auto; padding: 28px 20px 60px; }
+h1 { font-size: 26px; margin-bottom: 18px; }
+h2 { font-size: 19px; margin-bottom: 14px; }
+
+/* Cards */
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 22px;
+  margin-bottom: 22px;
+}
+.card.narrow { max-width: 440px; margin: 40px auto; }
+
+/* Forms */
+label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 12px; }
+input, select, textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  font-size: 15px;
+  font-family: inherit;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #fff;
+}
+input:focus, select:focus { outline: 2px solid #2563eb; outline-offset: -1px; }
+
+.row { display: flex; gap: 16px; align-items: flex-end; flex-wrap: wrap; margin-bottom: 16px; }
+.row label { flex: 1; min-width: 180px; margin-bottom: 0; }
+
+.btn {
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+.btn:hover { background: #f8fafc; }
+.btn.primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+.btn.primary:hover { background: #1d4ed8; }
+.btn.small { padding: 6px 12px; font-size: 13px; }
+
+.demo {
+  margin-top: 20px;
+  padding: 14px;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #e2e8f0; font-size: 15px; }
+th { color: #6b7280; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; }
+.low { color: #dc2626; font-weight: 700; }
+.good { color: #15803d; font-weight: 700; }
+
+/* Status buttons */
+.status-btns { display: flex; gap: 8px; }
+.status-btn {
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid #cbd5e1;
+  border-radius: 20px;
+  background: #fff;
+  cursor: pointer;
+}
+.status-btn.on-present { background: #16a34a; border-color: #16a34a; color: #fff; }
+.status-btn.on-absent { background: #dc2626; border-color: #dc2626; color: #fff; }
+.status-btn.on-late { background: #d97706; border-color: #d97706; color: #fff; }
+
+/* Summary cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.stat-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 18px;
+}
+.stat-card .big { font-size: 34px; font-weight: 800; }
+.stat-card .label { color: #6b7280; font-size: 14px; margin-top: 2px; }
+.stat-card .detail { font-size: 13px; color: #6b7280; margin-top: 8px; }
+.stat-card.warn { border-color: #fca5a5; background: #fef2f2; }
+
+.pill {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.pill.present { background: #dcfce7; color: #166534; }
+.pill.absent { background: #fee2e2; color: #991b1b; }
+.pill.late { background: #fef3c7; color: #92400e; }
+
+@media (max-width: 640px) {
+  .topbar { padding: 12px 16px; }
+  main { padding: 20px 14px 48px; }
+}
